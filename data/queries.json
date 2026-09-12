@@ -1,0 +1,282 @@
+[
+  {
+    "query_id": 1,
+    "query": "Which destination did the group eventually settle on?",
+    "answer_id": 4412,
+    "type": "semantic",
+    "hard": true
+  },
+  {
+    "query_id": 2,
+    "query": "Where were they ultimately going to travel?",
+    "answer_id": 4412,
+    "type": "semantic",
+    "hard": true
+  },
+  {
+    "query_id": 3,
+    "query": "What location was finally selected for the getaway?",
+    "answer_id": 4412,
+    "type": "semantic",
+    "hard": true
+  },
+  {
+    "query_id": 4,
+    "query": "Which database solution did everyone settle upon?",
+    "answer_id": 435,
+    "type": "semantic",
+    "hard": true
+  },
+  {
+    "query_id": 5,
+    "query": "What storage technology was ultimately chosen?",
+    "answer_id": 435,
+    "type": "semantic",
+    "hard": true
+  },
+  {
+    "query_id": 6,
+    "query": "Which venue was ultimately selected for the celebration?",
+    "answer_id": 1901,
+    "type": "semantic",
+    "hard": true
+  },
+  {
+    "query_id": 7,
+    "query": "Where would the birthday gathering take place?",
+    "answer_id": 1901,
+    "type": "semantic",
+    "hard": true
+  },
+  {
+    "query_id": 8,
+    "query": "What place did they finally choose for the party?",
+    "answer_id": 1901,
+    "type": "semantic",
+    "hard": true
+  },
+  {
+    "query_id": 9,
+    "query": "When did everyone agree about the trip destination?",
+    "answer_id": 4412,
+    "type": "semantic",
+    "hard": false
+  },
+  {
+    "query_id": 10,
+    "query": "When was the travel plan finalized?",
+    "answer_id": 4412,
+    "type": "semantic",
+    "hard": false
+  },
+  {
+    "query_id": 11,
+    "query": "Which place were people considering for their vacation?",
+    "answer_id": 4412,
+    "type": "semantic",
+    "hard": false
+  },
+  {
+    "query_id": 12,
+    "query": "What did the group settle on for the trip?",
+    "answer_id": 4412,
+    "type": "semantic",
+    "hard": false
+  },
+  {
+    "query_id": 13,
+    "query": "What was the agreed database choice?",
+    "answer_id": 435,
+    "type": "semantic",
+    "hard": false
+  },
+  {
+    "query_id": 14,
+    "query": "Which option did they choose for storing the project data?",
+    "answer_id": 435,
+    "type": "semantic",
+    "hard": false
+  },
+  {
+    "query_id": 15,
+    "query": "What database did the team finally agree to use?",
+    "answer_id": 435,
+    "type": "semantic",
+    "hard": false
+  },
+  {
+    "query_id": 16,
+    "query": "What was selected for the birthday celebration?",
+    "answer_id": 1901,
+    "type": "semantic",
+    "hard": false
+  },
+  {
+    "query_id": 17,
+    "query": "Where did the birthday group decide to meet?",
+    "answer_id": 1901,
+    "type": "semantic",
+    "hard": false
+  },
+  {
+    "query_id": 18,
+    "query": "What restaurant or cafe was chosen for the celebration?",
+    "answer_id": 1901,
+    "type": "semantic",
+    "hard": false
+  },
+  {
+    "query_id": 19,
+    "query": "What did Priya say about the hotel cost?",
+    "answer_id": 4413,
+    "type": "person",
+    "hard": false
+  },
+  {
+    "query_id": 20,
+    "query": "How much did Priya mention for accommodation?",
+    "answer_id": 4413,
+    "type": "person",
+    "hard": false
+  },
+  {
+    "query_id": 21,
+    "query": "What was Priya's comment about the nightly price?",
+    "answer_id": 4413,
+    "type": "person",
+    "hard": false
+  },
+  {
+    "query_id": 22,
+    "query": "What did Priya say about the database decision?",
+    "answer_id": 435,
+    "type": "person",
+    "hard": false
+  },
+  {
+    "query_id": 23,
+    "query": "Which database did Priya recommend?",
+    "answer_id": 435,
+    "type": "person",
+    "hard": false
+  },
+  {
+    "query_id": 24,
+    "query": "What did Priya think about the data structure?",
+    "answer_id": 415,
+    "type": "person",
+    "hard": false
+  },
+  {
+    "query_id": 25,
+    "query": "What did Priya say about the birthday venue?",
+    "answer_id": 1901,
+    "type": "person",
+    "hard": false
+  },
+  {
+    "query_id": 26,
+    "query": "What place did Priya suggest for the celebration?",
+    "answer_id": 1901,
+    "type": "person",
+    "hard": false
+  },
+  {
+    "query_id": 27,
+    "query": "What was discussed during the March database conversation?",
+    "answer_id": 435,
+    "type": "time",
+    "hard": false
+  },
+  {
+    "query_id": 28,
+    "query": "What decision was made in March?",
+    "answer_id": 435,
+    "type": "time",
+    "hard": false
+  },
+  {
+    "query_id": 29,
+    "query": "What did the group discuss around the middle of March?",
+    "answer_id": 435,
+    "type": "time",
+    "hard": false
+  },
+  {
+    "query_id": 30,
+    "query": "What happened in the May birthday discussion?",
+    "answer_id": 1901,
+    "type": "time",
+    "hard": false
+  },
+  {
+    "query_id": 31,
+    "query": "What was decided during the May conversation?",
+    "answer_id": 1901,
+    "type": "time",
+    "hard": false
+  },
+  {
+    "query_id": 32,
+    "query": "What did they discuss in August about travelling?",
+    "answer_id": 4412,
+    "type": "time",
+    "hard": false
+  },
+  {
+    "query_id": 33,
+    "query": "What decision appeared in the August chat?",
+    "answer_id": 4412,
+    "type": "time",
+    "hard": false
+  },
+  {
+    "query_id": 34,
+    "query": "What was being planned during the August trip conversation?",
+    "answer_id": 4412,
+    "type": "time",
+    "hard": false
+  },
+  {
+    "query_id": 35,
+    "query": "What dates did everyone discuss for the holiday?",
+    "answer_id": 4407,
+    "type": "semantic",
+    "hard": false
+  },
+  {
+    "query_id": 36,
+    "query": "What travel dates were proposed for the group?",
+    "answer_id": 4407,
+    "type": "semantic",
+    "hard": false
+  },
+  {
+    "query_id": 37,
+    "query": "How much would the accommodation cost per night?",
+    "answer_id": 4413,
+    "type": "semantic",
+    "hard": false
+  },
+  {
+    "query_id": 38,
+    "query": "How expensive was the birthday plan expected to be?",
+    "answer_id": 1893,
+    "type": "semantic",
+    "hard": false
+  },
+  {
+    "query_id": 39,
+    "query": "What time was the birthday meetup planned for?",
+    "answer_id": 1887,
+    "type": "time",
+    "hard": false
+  },
+  {
+    "query_id": 40,
+    "query": "What evening timing did they settle on for the celebration?",
+    "answer_id": 1887,
+    "type": "time",
+    "hard": false
+  }
+]
