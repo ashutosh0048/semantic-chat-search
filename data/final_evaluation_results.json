@@ -1,0 +1,562 @@
+[
+  {
+    "query": "Which destination did the group eventually settle on?",
+    "expected": "4412",
+    "retrieved": [
+      "4412",
+      "435",
+      "4421",
+      "424",
+      "1881"
+    ],
+    "hit1": true,
+    "hit3": true,
+    "hit5": true
+  },
+  {
+    "query": "Where were they ultimately going to travel?",
+    "expected": "4412",
+    "retrieved": [
+      "4412",
+      "4405",
+      "4421",
+      "4441",
+      "1881"
+    ],
+    "hit1": true,
+    "hit3": true,
+    "hit5": true
+  },
+  {
+    "query": "What location was finally selected for the getaway?",
+    "expected": "4412",
+    "retrieved": [
+      "4412",
+      "1881",
+      "4421",
+      "4441",
+      "1896"
+    ],
+    "hit1": true,
+    "hit3": true,
+    "hit5": true
+  },
+  {
+    "query": "Which database solution did everyone settle upon?",
+    "expected": "435",
+    "retrieved": [
+      "4412",
+      "411",
+      "413",
+      "433",
+      "424"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What storage technology was ultimately chosen?",
+    "expected": "435",
+    "retrieved": [
+      "4412",
+      "424",
+      "4396",
+      "411",
+      "1889"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "Which venue was ultimately selected for the celebration?",
+    "expected": "1901",
+    "retrieved": [
+      "4412",
+      "428",
+      "435",
+      "424",
+      "1891"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "Where would the birthday gathering take place?",
+    "expected": "1901",
+    "retrieved": [
+      "1871",
+      "4427",
+      "4419",
+      "1887",
+      "1872"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What place did they finally choose for the party?",
+    "expected": "1901",
+    "retrieved": [
+      "4412",
+      "4441",
+      "4421",
+      "1881",
+      "4401"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "When did everyone agree about the trip destination?",
+    "expected": "4412",
+    "retrieved": [
+      "4412",
+      "424",
+      "435",
+      "4405",
+      "4421"
+    ],
+    "hit1": true,
+    "hit3": true,
+    "hit5": true
+  },
+  {
+    "query": "When was the travel plan finalized?",
+    "expected": "4412",
+    "retrieved": [
+      "4412",
+      "4410",
+      "1900",
+      "418",
+      "424"
+    ],
+    "hit1": true,
+    "hit3": true,
+    "hit5": true
+  },
+  {
+    "query": "Which place were people considering for their vacation?",
+    "expected": "4412",
+    "retrieved": [
+      "1881",
+      "1896",
+      "4416",
+      "1872",
+      "4414"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What did the group settle on for the trip?",
+    "expected": "4412",
+    "retrieved": [
+      "4412",
+      "435",
+      "424",
+      "4441",
+      "4421"
+    ],
+    "hit1": true,
+    "hit3": true,
+    "hit5": true
+  },
+  {
+    "query": "What was the agreed database choice?",
+    "expected": "435",
+    "retrieved": [
+      "4412",
+      "411",
+      "413",
+      "424",
+      "433"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "Which option did they choose for storing the project data?",
+    "expected": "435",
+    "retrieved": [
+      "4412",
+      "411",
+      "4396",
+      "1889",
+      "424"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What database did the team finally agree to use?",
+    "expected": "435",
+    "retrieved": [
+      "4412",
+      "411",
+      "424",
+      "1891",
+      "428"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What was selected for the birthday celebration?",
+    "expected": "1901",
+    "retrieved": [
+      "4412",
+      "1871",
+      "4441",
+      "4401",
+      "4419"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "Where did the birthday group decide to meet?",
+    "expected": "1901",
+    "retrieved": [
+      "4412",
+      "1871",
+      "4419",
+      "4441",
+      "1887"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What restaurant or cafe was chosen for the celebration?",
+    "expected": "1901",
+    "retrieved": [
+      "4412",
+      "1872",
+      "1886",
+      "1871",
+      "4416"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What did Priya say about the hotel cost?",
+    "expected": "4413",
+    "retrieved": [
+      "4416",
+      "4424",
+      "4413",
+      "4394",
+      "4438"
+    ],
+    "hit1": false,
+    "hit3": true,
+    "hit5": true
+  },
+  {
+    "query": "How much did Priya mention for accommodation?",
+    "expected": "4413",
+    "retrieved": [
+      "4416",
+      "4414",
+      "4424",
+      "4413",
+      "4401"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": true
+  },
+  {
+    "query": "What was Priya's comment about the nightly price?",
+    "expected": "4413",
+    "retrieved": [
+      "4424",
+      "4413",
+      "4416",
+      "4401",
+      "4441"
+    ],
+    "hit1": false,
+    "hit3": true,
+    "hit5": true
+  },
+  {
+    "query": "What did Priya say about the database decision?",
+    "expected": "435",
+    "retrieved": [
+      "4412",
+      "411",
+      "413",
+      "433",
+      "424"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "Which database did Priya recommend?",
+    "expected": "435",
+    "retrieved": [
+      "411",
+      "413",
+      "433",
+      "415",
+      "414"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What did Priya think about the data structure?",
+    "expected": "415",
+    "retrieved": [
+      "411",
+      "415",
+      "413",
+      "430",
+      "433"
+    ],
+    "hit1": false,
+    "hit3": true,
+    "hit5": true
+  },
+  {
+    "query": "What did Priya say about the birthday venue?",
+    "expected": "1901",
+    "retrieved": [
+      "1871",
+      "4416",
+      "4419",
+      "4414",
+      "1887"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What place did Priya suggest for the celebration?",
+    "expected": "1901",
+    "retrieved": [
+      "1871",
+      "4414",
+      "4401",
+      "4423",
+      "4419"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What was discussed during the March database conversation?",
+    "expected": "435",
+    "retrieved": [
+      "411",
+      "414",
+      "413",
+      "4427",
+      "433"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What decision was made in March?",
+    "expected": "435",
+    "retrieved": [
+      "4412",
+      "424",
+      "435",
+      "4427",
+      "4419"
+    ],
+    "hit1": false,
+    "hit3": true,
+    "hit5": true
+  },
+  {
+    "query": "What did the group discuss around the middle of March?",
+    "expected": "435",
+    "retrieved": [
+      "435",
+      "4427",
+      "4419",
+      "424",
+      "422"
+    ],
+    "hit1": true,
+    "hit3": true,
+    "hit5": true
+  },
+  {
+    "query": "What happened in the May birthday discussion?",
+    "expected": "1901",
+    "retrieved": [
+      "4427",
+      "1871",
+      "4419",
+      "1887",
+      "4407"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What was decided during the May conversation?",
+    "expected": "1901",
+    "retrieved": [
+      "4412",
+      "424",
+      "435",
+      "4441",
+      "4427"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What did they discuss in August about travelling?",
+    "expected": "4412",
+    "retrieved": [
+      "4405",
+      "4427",
+      "4416",
+      "4438",
+      "4404"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What decision appeared in the August chat?",
+    "expected": "4412",
+    "retrieved": [
+      "4412",
+      "4427",
+      "4441",
+      "4401",
+      "4419"
+    ],
+    "hit1": true,
+    "hit3": true,
+    "hit5": true
+  },
+  {
+    "query": "What was being planned during the August trip conversation?",
+    "expected": "4412",
+    "retrieved": [
+      "4427",
+      "1887",
+      "4405",
+      "4401",
+      "4416"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What dates did everyone discuss for the holiday?",
+    "expected": "4407",
+    "retrieved": [
+      "4419",
+      "4427",
+      "1871",
+      "1887",
+      "1902"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What travel dates were proposed for the group?",
+    "expected": "4407",
+    "retrieved": [
+      "4419",
+      "4427",
+      "4405",
+      "1899",
+      "4401"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "How much would the accommodation cost per night?",
+    "expected": "4413",
+    "retrieved": [
+      "4413",
+      "4416",
+      "4424",
+      "426",
+      "4396"
+    ],
+    "hit1": true,
+    "hit3": true,
+    "hit5": true
+  },
+  {
+    "query": "How expensive was the birthday plan expected to be?",
+    "expected": "1893",
+    "retrieved": [
+      "4396",
+      "1871",
+      "426",
+      "1885",
+      "4419"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": false
+  },
+  {
+    "query": "What time was the birthday meetup planned for?",
+    "expected": "1887",
+    "retrieved": [
+      "1871",
+      "4419",
+      "4427",
+      "1887",
+      "1899"
+    ],
+    "hit1": false,
+    "hit3": false,
+    "hit5": true
+  },
+  {
+    "query": "What evening timing did they settle on for the celebration?",
+    "expected": "1887",
+    "retrieved": [
+      "4412",
+      "4413",
+      "1887",
+      "4419",
+      "428"
+    ],
+    "hit1": false,
+    "hit3": true,
+    "hit5": true
+  }
+]
