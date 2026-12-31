@@ -199,4 +199,6 @@ The evaluation corpus is synthetic, and the current system can still confuse clo
 
 ## Demo
 
+Pull Request
+
 A short demonstration video shows live semantic queries, including zero-word-overlap examples, and the retrieved message with surrounding conversation context.
